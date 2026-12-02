@@ -1,0 +1,3 @@
+database,ID,Description,backgrounds_returned,backgrounds_significant,significant_backgrounds
+GO_CC,GO:0031253,cell projection membrane,3,3,B1_original;B2_clinical_conditioned;B3_binding_conditioned
+GO_MF,GO:0140993,histone modifying activity,3,3,B1_original;B2_clinical_conditioned;B3_binding_conditioned

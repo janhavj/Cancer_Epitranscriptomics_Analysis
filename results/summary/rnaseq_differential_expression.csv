@@ -1,0 +1,5 @@
+"contrast","cell_line","treatment","retained_genes","tested_genes","adjusted_p_available","significant_FDR","upregulated","downregulated","total_DEGs"
+"C01","HeLa","NSUN2_KD",21126,21126,21126,1,0,1,1
+"C02","HeLa","SRSF2_KD",21126,21126,21126,6948,1220,1596,2816
+"C03","K562","NSUN2_KD",22304,22304,22304,80,36,44,80
+"C04","K562","SRSF2_P95H",22304,22304,22304,886,189,669,858

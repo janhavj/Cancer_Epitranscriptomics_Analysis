@@ -1,0 +1,56 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+
+# Large datasets
+data/raw/
+data/processed/
+data/reference/
+
+# Generated outputs
+results/
+figures/
+logs/
+
+# Selected publication outputs
+!results/
+results/*
+!results/summary/
+!results/summary/**
+
+!figures/
+figures/*
+!figures/summary/
+!figures/summary/**
+
+# Temporary and backup files
+*.bak
+*.tmp
+*_original.R
+*.log
+-u
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key

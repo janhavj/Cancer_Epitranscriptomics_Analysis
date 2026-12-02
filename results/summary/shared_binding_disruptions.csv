@@ -1,0 +1,5 @@
+category,regions,percentage
+Shared_loss,25470,23.15307207723145
+NSUN2_specific_loss,9811,8.918523366694847
+P95H_specific_loss,15096,13.722763096893834
+Conserved_in_both,59630,54.20564145917987

@@ -1,0 +1,16 @@
+metric,genes
+Integrated_gene_universe,21465
+Both_RNAseq_FDR_available,18297
+NSUN2_DEGs,73
+P95H_DEGs,765
+Both_DEGs,45
+Concordant_DEGs,38
+Discordant_DEGs,7
+Binding_genes,13560
+Shared_loss_genes,8094
+Clinical_genes,4023
+Recurrent_clinical_genes,222
+Expression_and_binding,8
+Binding_and_clinical,2382
+Expression_and_clinical,7
+Three_layer_candidates,2

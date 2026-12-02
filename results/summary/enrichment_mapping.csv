@@ -1,0 +1,7 @@
+gene_set,original_genes,mapped_ensembl_genes,unique_entrez_genes,original_background,mapped_background,mapping_pct
+NSUN2_DEGs,73,68,68,18297,14527,93.1506849315068
+P95H_DEGs,765,648,648,18297,14527,84.7058823529412
+Concordant_DEGs,38,35,35,18297,14527,92.1052631578947
+Shared_binding_loss,8094,6985,6983,13560,10767,86.2984927106499
+Binding_clinical,2382,2200,2200,13560,10767,92.3593618807725
+Recurrent_clinical,222,187,187,4023,3616,84.2342342342342

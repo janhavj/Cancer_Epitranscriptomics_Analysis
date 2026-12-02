@@ -1,0 +1,16 @@
+background,database,foreground_genes,background_genes,returned_terms,significant_terms,status
+B1_original,GO_BP,2200,10767,4429,725,Completed
+B1_original,GO_MF,2200,10767,790,60,Completed
+B1_original,GO_CC,2200,10767,602,69,Completed
+B1_original,KEGG,2200,10767,323,66,Completed
+B1_original,Reactome,2200,10767,1259,124,Completed
+B2_clinical_conditioned,GO_BP,2200,2837,2606,0,Completed
+B2_clinical_conditioned,GO_MF,2200,2837,400,11,Completed
+B2_clinical_conditioned,GO_CC,2200,2837,381,9,Completed
+B2_clinical_conditioned,KEGG,2200,2837,238,0,Completed
+B2_clinical_conditioned,Reactome,2200,2837,709,0,Completed
+B3_binding_conditioned,GO_BP,2200,6983,3802,560,Completed
+B3_binding_conditioned,GO_MF,2200,6983,670,45,Completed
+B3_binding_conditioned,GO_CC,2200,6983,524,52,Completed
+B3_binding_conditioned,KEGG,2200,6983,295,82,Completed
+B3_binding_conditioned,Reactome,2200,6983,1094,146,Completed
